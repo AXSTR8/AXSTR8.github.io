@@ -1,0 +1,240 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex | Mathematical Physics & AI</title>
+  <meta name="description" content="Alex's personal GitHub Pages homepage: Mathematical Physics, AI for Science, and related research ideas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Serif:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8f3ea;
+      --panel: #fffaf2;
+      --ink: #1f1a17;
+      --muted: #5d544b;
+      --accent: #0f766e;
+      --accent-soft: #ddf3ef;
+      --line: #e6d9c9;
+      --signal: #b45309;
+      --shadow: rgba(31, 26, 23, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 14%, rgba(15, 118, 110, 0.16) 0, rgba(15, 118, 110, 0) 40%),
+        radial-gradient(circle at 87% 8%, rgba(180, 83, 9, 0.14) 0, rgba(180, 83, 9, 0) 36%),
+        linear-gradient(165deg, #fbf6ef 0%, #f7efe3 48%, #f6ecdf 100%);
+      min-height: 100vh;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    .wrap {
+      width: min(980px, 92vw);
+      margin: 3.5rem auto;
+      display: grid;
+      gap: 1.3rem;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 14px 38px -22px var(--shadow);
+      padding: clamp(1.2rem, 2.7vw, 2.1rem);
+      backdrop-filter: blur(2px);
+      transform: translateY(18px);
+      opacity: 0;
+      animation: fadeUp 0.75s ease forwards;
+    }
+
+    .card:nth-child(2) {
+      animation-delay: 0.16s;
+    }
+
+    .card:nth-child(3) {
+      animation-delay: 0.31s;
+    }
+
+    .eyebrow {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--signal);
+      margin: 0 0 0.45rem;
+      font-weight: 700;
+    }
+
+    h1,
+    h2 {
+      margin: 0;
+      line-height: 1.15;
+      color: #181311;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5.7vw, 3.9rem);
+      letter-spacing: -0.03em;
+    }
+
+    .subtitle {
+      margin-top: 0.95rem;
+      max-width: 63ch;
+      color: var(--muted);
+      font-size: clamp(1rem, 1.5vw, 1.15rem);
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 1.2rem;
+    }
+
+    .pill {
+      border: 1px solid #cfe8e4;
+      background: var(--accent-soft);
+      color: #0a4f49;
+      border-radius: 999px;
+      padding: 0.33rem 0.8rem;
+      font-size: 0.86rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    h2 {
+      font-size: clamp(1.4rem, 2.7vw, 2rem);
+      margin-bottom: 0.85rem;
+    }
+
+    p {
+      margin: 0;
+      color: #2c2520;
+    }
+
+    .intro {
+      display: grid;
+      gap: 0.95rem;
+    }
+
+    .note {
+      border-left: 4px solid var(--signal);
+      background: #fff4e7;
+      padding: 0.8rem 1rem;
+      border-radius: 10px;
+      color: #4a3d31;
+      font-family: "IBM Plex Serif", Georgia, serif;
+    }
+
+    .caveats {
+      margin: 0;
+      padding-left: 1.2rem;
+      display: grid;
+      gap: 0.88rem;
+    }
+
+    .caveats li {
+      color: #2f2822;
+    }
+
+    a {
+      color: #0f766e;
+      font-weight: 700;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 2px;
+    }
+
+    .footer {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .wrap {
+        margin: 1.4rem auto 2.1rem;
+        gap: 1rem;
+      }
+
+      .card {
+        border-radius: 16px;
+      }
+
+      .subtitle {
+        margin-top: 0.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <p class="eyebrow">Personal Homepage</p>
+      <h1>Hi, I am Alex.</h1>
+      <p class="subtitle">
+        I am interested in Mathematical Physics and AI. On this GitHub profile, I share repositories based on ideas I have explored over recent weeks, months, and years.
+      </p>
+      <div class="pill-row" aria-label="Research interests">
+        <span class="pill">Differential Geometry</span>
+        <span class="pill">Mathematical Physics</span>
+        <span class="pill">Category Theory</span>
+        <span class="pill">AI for Science</span>
+        <span class="pill">Generative World Models</span>
+        <span class="pill">AI for Finance</span>
+      </div>
+    </section>
+
+    <section class="card intro">
+      <h2>Connect and Collaborate</h2>
+      <p>
+        If you are working in any of these areas, or on connections between them, feel free to reach out.
+        I also welcome suggestions and improvements for my public repositories.
+      </p>
+      <p class="note">
+        GitHub: <a href="https://github.com/AXSTR8" target="_blank" rel="noopener noreferrer">github.com/AXSTR8</a>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Project Caveats</h2>
+      <ol class="caveats">
+        <li>
+          AI coding agents and hardware progress let me iterate very quickly. A significant portion of my implementation code is agent-generated.
+          I review essential parts carefully, but not every generated line, so mistakes may still exist.
+        </li>
+        <li>
+          Many ideas come from topics I read about. Because time is limited, I do not always conduct an exhaustive literature review before building.
+          I sometimes use AI models to check related work and cite useful references in the repositories when available.
+          This is one of several reasons I share ideas here on GitHub rather than on formal scientific archives.
+        </li>
+        <li>
+          My personal compute budget is limited, so I often test on smaller models and compare performance in that regime.
+          Conclusions about relative performance may change at larger scales.
+        </li>
+      </ol>
+      <p class="footer">Last updated: March 1, 2026</p>
+    </section>
+  </main>
+</body>
+</html>
